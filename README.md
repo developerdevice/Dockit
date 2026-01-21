@@ -49,7 +49,7 @@ For detailed installation instructions, see [INSTALL.md](INSTALL.md).
 ### Quick Install
 
 ```bash
-pip install dockit
+pip install dockit-tool
 dockit version
 ```
 

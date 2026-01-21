@@ -7,7 +7,7 @@
 The recommended approach is to install dockit system-wide so it's available in any terminal:
 
 ```bash
-pip install dockit
+pip install dockit-tool
 ```
 
 Then use directly from anywhere:

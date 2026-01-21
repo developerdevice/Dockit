@@ -5,7 +5,7 @@
 ### Linux / macOS
 
 ```bash
-pip install dockit
+pip install dockit-tool
 ```
 
 Then verify:
@@ -17,7 +17,7 @@ dockit version
 ### Windows
 
 ```bash
-pip install dockit
+pip install dockit-tool
 ```
 
 Then verify in PowerShell or CMD:
@@ -37,7 +37,7 @@ The simplest and most reliable method.
 **Install:**
 
 ```bash
-pip install dockit
+pip install dockit-tool
 ```
 
 **Usage:**
@@ -115,7 +115,7 @@ dockit version
 **Solution 3: Reinstall in global location (Linux)**
 
 ```bash
-sudo pip install dockit
+sudo pip install dockit-tool
 ```
 
 Then it installs to `/usr/local/bin/dockit` (available everywhere).
@@ -131,7 +131,7 @@ pip install --user dockit
 Or use `sudo` (less recommended):
 
 ```bash
-sudo pip install dockit
+sudo pip install dockit-tool
 ```
 
 ### Windows: "dockit.exe not found"
@@ -186,7 +186,7 @@ source myproject/bin/activate  # Linux/macOS
 # or
 myproject\Scripts\activate     # Windows
 
-pip install dockit
+pip install dockit-tool
 dockit ps
 ```
 
